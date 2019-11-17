@@ -1,4 +1,4 @@
-### ### ## Aplicação BS2-APP
+## Aplicação BS2-APP
 
 ### Configurações da Aplicação
 
